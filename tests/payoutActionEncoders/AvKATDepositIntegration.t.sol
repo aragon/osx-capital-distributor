@@ -44,11 +44,13 @@ abstract contract AvKATDepositFixture is Test {
         feeRecipient = makeAddr("avkat-fee-recipient");
 
         dao = DAO(
-            payable(address(
+            payable(
+                address(
                     new ERC1967Proxy(
                         address(new DAO()), abi.encodeCall(DAO.initialize, (bytes(""), address(this), address(0), ""))
                     )
-                ))
+                )
+            )
         );
         strategies = new AllocatorStrategyFactory();
         ActionEncoderFactory encoders = new ActionEncoderFactory();
