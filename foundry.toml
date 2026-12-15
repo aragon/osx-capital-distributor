@@ -28,6 +28,8 @@ mainnet = { key = "${API_KEY_ETHERSCAN}" }
 sepolia = { key = "${API_KEY_ETHERSCAN}" }
 
 [fmt]
+# Preserve the exact encoder source assessed by Halborn at 6a40cfb.
+ignore = ["src/payoutActionEncoders/VotingEscrowLockPayoutActionEncoder.sol"]
 bracket_spacing = true
 int_types = "long"
 line_length = 120
