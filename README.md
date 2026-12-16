@@ -56,7 +56,7 @@ The [CI workflow](.github/workflows/ci.yml) uses the `ci` profile, which raises 
 | Goal                                                          | Read                                                                                                                                     |
 | ------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------- |
 | Create campaigns, serve proofs, and integrate claims          | [Campaign walkthrough](https://github.com/aragon/protocol-doc/blob/main/guides/distribute-tokens.md)                                     |
-| Configure deployment, installation, and execution permissions | [Deployment guide](https://github.com/aragon/protocol-doc/blob/main/deployment/capital-distributor.md)                                   |
+| Deploy and verify Capital Distributor                        | [Deployment guide](./DEPLOYMENT.md)                                                                                                     |
 | Generate Merkle roots and proof files                         | [Merkle tools](https://github.com/aragon/protocol-doc/blob/main/tooling/capital-distributor-merkle.md)                                   |
 | Look up campaign structs and external methods                 | [Plugin interface](src/interfaces/ICapitalDistributorPlugin.sol)                                                                         |
 | Extend allocation or payout behavior                          | [Strategy base](src/allocatorStrategies/AllocatorStrategyBase.sol), [encoder base](src/payoutActionEncoders/PayoutActionEncoderBase.sol) |
