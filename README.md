@@ -53,15 +53,15 @@ The [CI workflow](.github/workflows/ci.yml) uses the `ci` profile, which raises 
 
 ## Guides and source
 
-| Goal                                                          | Read                                                                                                                                     |
-| ------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------- |
-| Create campaigns, serve proofs, and integrate claims          | [Campaign walkthrough](https://github.com/aragon/protocol-doc/blob/main/guides/distribute-tokens.md)                                     |
-| Deploy and verify Capital Distributor                        | [Deployment guide](./DEPLOYMENT.md)                                                                                                     |
-| Generate Merkle roots and proof files                         | [Merkle tools](https://github.com/aragon/protocol-doc/blob/main/tooling/capital-distributor-merkle.md)                                   |
-| Look up campaign structs and external methods                 | [Plugin interface](src/interfaces/ICapitalDistributorPlugin.sol)                                                                         |
-| Extend allocation or payout behavior                          | [Strategy base](src/allocatorStrategies/AllocatorStrategyBase.sol), [encoder base](src/payoutActionEncoders/PayoutActionEncoderBase.sol) |
-| Review tests                                                  | [Test directory](tests/)                                                                                                                 |
-| Review audit material                                         | [Audit directory](audits/)                                                                                                               |
+| Goal                                                 | Read                                                                                                                                     |
+| ---------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------- |
+| Create campaigns, serve proofs, and integrate claims | [Campaign walkthrough](https://github.com/aragon/protocol-doc/blob/main/guides/distribute-tokens.md)                                     |
+| Deploy and verify Capital Distributor                | [Deployment guide](./DEPLOYMENT.md)                                                                                                      |
+| Generate Merkle roots and proof files                | [Merkle tools](https://github.com/aragon/protocol-doc/blob/main/tooling/capital-distributor-merkle.md)                                   |
+| Look up campaign structs and external methods        | [Plugin interface](src/interfaces/ICapitalDistributorPlugin.sol)                                                                         |
+| Extend allocation or payout behavior                 | [Strategy base](src/allocatorStrategies/AllocatorStrategyBase.sol), [encoder base](src/payoutActionEncoders/PayoutActionEncoderBase.sol) |
+| Review tests                                         | [Test directory](tests/)                                                                                                                 |
+| Review audit material                                | [Audit directory](audits/)                                                                                                               |
 
 Audit reports are stored in [`audits/`](audits/); each report identifies its covered revision and scope.
 
